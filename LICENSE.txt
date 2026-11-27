@@ -1,0 +1,59 @@
+BRIGHT SMILE LANDING PAGE TEMPLATE — LICENSE
+=============================================
+
+This license covers the files in this download: index.html, css/style.css,
+js/main.js, README.md and LICENSE.txt (the "Template").
+
+By purchasing or downloading the Template you (the "Licensee") receive a
+non-exclusive, non-transferable, worldwide license to use it under the terms
+below.
+
+YOU MAY
+-------
+1. Use the Template to build websites for yourself, your business, or your
+   clients, including paid client work. There is no limit on the number of
+   websites you build with it.
+2. Modify the Template in any way: change the text, colours, fonts, layout,
+   images and code.
+3. Host the resulting websites on any domain and keep them online for as long
+   as you like.
+4. Use the Template in commercial projects.
+
+YOU MAY NOT
+-----------
+1. Resell, sublicense, rent, lease or otherwise redistribute the Template or
+   any part of it, modified or not, as a template, theme, UI kit, starter,
+   code snippet pack or similar product, whether for free or for a fee.
+2. Include the Template or a modified version of it in a product, service or
+   tool whose purpose is to let other people generate or build websites from
+   it (site builders, template marketplaces, no-code tools, AI training sets).
+3. Share the Template files with people outside your organisation or your
+   direct client project. Each purchase covers one person or one company and
+   its contractors working on that company's projects.
+4. Claim authorship of the Template itself. You may, of course, present the
+   finished website as your own work.
+
+ATTRIBUTION
+-----------
+Not required. You may remove any mention of the Template's origin from the
+finished website.
+
+THIRD-PARTY CONTENT
+-------------------
+Fonts are loaded from Google Fonts under their own licenses (SIL Open Font
+License). The demo text, business name, prices, figures and testimonials are
+fictional placeholders and must be replaced before publishing.
+
+WARRANTY
+--------
+The Template is provided "as is", without warranty of any kind. The author is
+not liable for any damages arising from its use. Browser behaviour may change
+over time; test your finished website before launch.
+
+TERMINATION
+-----------
+This license ends automatically if you breach any of its terms. On
+termination you must stop distributing the Template; websites already built
+with it may stay online.
+
+Copyright (c) 2026. All rights reserved except as granted above.
